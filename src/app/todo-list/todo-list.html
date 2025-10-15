@@ -1,0 +1,5 @@
+<ul id="myUL">
+  @for (todo of todos(); track todo.id) {
+    <app-todo-item [todoItem]="todo" />
+  }
+</ul>

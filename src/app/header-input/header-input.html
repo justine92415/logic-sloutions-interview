@@ -1,0 +1,5 @@
+<form id="myDIV" class="header" [formGroup]="form">
+  <h2 style="margin:5px">My To Do List</h2>
+  <input type="text" id="myInput" placeholder="Title..." formControlName="todoText">
+  <span (click)="addTodo()" class="addBtn">Add</span>
+</form>

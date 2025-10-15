@@ -1,0 +1,4 @@
+<li [class.checked]="todoItem().completed" (click)="onToggleTodoHandler()">
+  {{ todoItem().text }}
+  <span class="close" (click)="onRemoveTodoHandler($event)">×</span>
+</li>
